@@ -1,19 +1,19 @@
 <!DOCTYPE html>
 <html>
     <head>
-        <meta charset="UTF-8">
-        <title>Suma con POST</title>
-        <link rel="stylesheet" href="estilos.css">
-        <script src="funciones.js"></script>
+        <meta charset="ISO-8859-9">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Formulario suma AJAX</title>
+        <script src="js/funciones.js"></script>
+        <link rel="stylesheet" href="estilos/estilos.css"/>
     </head>
     <body>
-        <h1>Suma de dos numeros</h1>
-        Primer numero:
-        <input type="number" id="num1"><br><br>
-        Segundo numero:
-        <input type="number" id="num2"><br>
-        
-        <section id="resul" class="resultado"></section><br>
-        <button onclick="sumar();">Sumar</button>
+        <form onsubmit = "return sumar();">
+            <input id = "num1">
+            <input id = "num2">
+            <input type = "submit">
+        </form>
+            <br><br>
+        <section id = "resul" class="resultado"></section>
     </body>
 </html>
